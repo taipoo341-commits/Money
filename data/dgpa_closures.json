@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T06:50:34+08:00",
+  "updatedAt": "2026-12-30T05:25:32+08:00",
   "source": "https://www.dgpa.gov.tw",
   "pagesScanned": 51,
   "historyComplete": true,
@@ -20,10 +20,10 @@
     "sourceDate": {
       "rocYear": 115,
       "month": 12,
-      "day": 29
+      "day": 30
     },
-    "officialUpdatedAt": "2026/12/29 06:47:15",
-    "checkedAt": "2026-12-29T06:50:34+08:00",
+    "officialUpdatedAt": "2026/12/30 05:20:15",
+    "checkedAt": "2026-12-30T05:25:32+08:00",
     "message": ""
   },
   "reviewItems": [],
