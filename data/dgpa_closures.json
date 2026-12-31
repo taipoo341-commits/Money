@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-31T01:52:14+08:00",
+  "updatedAt": "2027-01-01T06:01:16+08:00",
   "source": "https://www.dgpa.gov.tw",
   "pagesScanned": 51,
   "historyComplete": true,
   "coverage": {
     "minRocYear": 107,
     "minMonth": 4,
-    "maxRocYear": 115,
-    "maxMonth": 12
+    "maxRocYear": 116,
+    "maxMonth": 1
   },
   "lastEvent": {
     "rocYear": 115,
@@ -18,12 +18,12 @@
   "dailyStatus": {
     "ok": true,
     "sourceDate": {
-      "rocYear": 115,
-      "month": 12,
-      "day": 31
+      "rocYear": 116,
+      "month": 1,
+      "day": 1
     },
-    "officialUpdatedAt": "2026/12/31 01:50:15",
-    "checkedAt": "2026-12-31T01:52:14+08:00",
+    "officialUpdatedAt": "2027/01/01 05:59:26",
+    "checkedAt": "2027-01-01T06:01:16+08:00",
     "message": ""
   },
   "reviewItems": [],
